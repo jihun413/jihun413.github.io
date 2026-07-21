@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
     <script src="game.js" defer></script>
+    <script src="platformer.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -107,6 +108,25 @@
             <button type="button" data-direction="right" aria-label="오른쪽으로 이동">→</button>
           </div>
           <p class="game-help">Arrow keys / WASD / swipe</p>
+        </div>
+        <div class="platformer-shell">
+          <div class="game-toolbar" aria-live="polite">
+            <span>Stars <strong id="platformer-score">0</strong></span>
+            <span>Lives <strong id="platformer-lives">3</strong></span>
+            <span id="platformer-status">Ready</span>
+          </div>
+          <canvas id="platformer-canvas" width="640" height="360" aria-label="오리지널 플랫폼 게임 보드"></canvas>
+          <div class="game-actions">
+            <button id="platformer-start" type="button">Start</button>
+            <button id="platformer-pause" type="button" disabled>Pause</button>
+            <button id="platformer-restart" type="button">Restart</button>
+          </div>
+          <div class="platformer-controls" aria-label="플랫폼 게임 조작 버튼">
+            <button type="button" data-platformer-control="left" aria-label="왼쪽 이동">←</button>
+            <button type="button" data-platformer-control="jump" aria-label="점프">↟</button>
+            <button type="button" data-platformer-control="right" aria-label="오른쪽 이동">→</button>
+          </div>
+          <p class="game-help">Arrow keys / A D / Space / mobile buttons</p>
         </div>
       </section>
 

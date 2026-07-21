@@ -53,6 +53,11 @@ h2 { font-size: clamp(2.5rem, 6vw, 5.5rem); margin-bottom: 28px; }
 .game-toolbar { display: flex; font-family: monospace; font-size: .78rem; justify-content: space-between; margin-bottom: 12px; }
 .game-toolbar strong { color: var(--accent); font-size: 1rem; }
 #snake-canvas { background: #17211d; display: block; height: auto; image-rendering: pixelated; max-width: 100%; touch-action: none; width: 400px; }
+.platformer-shell { background: #dfe8ef; border: 1px solid var(--ink); margin-top: 42px; max-width: 710px; padding: 18px; }
+#platformer-canvas { background: #b9dff0; display: block; height: auto; max-width: 100%; touch-action: none; width: 640px; }
+.platformer-controls { display: flex; gap: 8px; justify-content: center; margin: 16px auto 8px; }
+.platformer-controls button { background: var(--ink); border: 1px solid var(--ink); color: var(--paper); cursor: pointer; font: inherit; height: 42px; touch-action: manipulation; width: 58px; }
+.platformer-controls button:hover, .platformer-controls button:focus-visible, .platformer-controls button.is-pressed { background: var(--accent); }
 .game-actions { display: flex; gap: 8px; margin-top: 14px; }
 .game-actions button, .direction-pad button { background: var(--ink); border: 1px solid var(--ink); color: var(--paper); cursor: pointer; font: inherit; }
 .game-actions button { padding: 9px 14px; }
@@ -85,6 +90,7 @@ h2 { font-size: clamp(2.5rem, 6vw, 5.5rem); margin-bottom: 28px; }
   .research-grid { grid-template-columns: 1fr; }
   .game-preview { margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; }
   .game-shell { padding: 12px; }
+  .platformer-shell { padding: 12px; }
   .site-footer { align-items: flex-start; flex-direction: column; gap: 8px; padding-left: 20px; padding-right: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
