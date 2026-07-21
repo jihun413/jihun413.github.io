@@ -7,6 +7,7 @@
     <title>김지훈 | Linux Kernel Software Engineer</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
+    <script src="game.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -20,6 +21,8 @@
         <a href="#about">About</a>
         <a href="#stack">Stack</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
         <a href="#games">Games</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -62,15 +65,53 @@
         </div>
       </section>
 
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <p class="section-label">04 / Experience</p>
+        <h2 id="experience-title">Patterns become<br>practice.</h2>
+        <div class="timeline" aria-label="가상 경력 타임라인">
+          <article class="timeline-item"><span>2024 — now</span><div><h3>Kernel Systems Lab</h3><p>가상 경력 · Linux kernel performance and observability</p></div></article>
+          <article class="timeline-item"><span>2022 — 2024</span><div><h3>Runtime Infrastructure</h3><p>가상 경력 · dependable systems and debugging tools</p></div></article>
+        </div>
+        <p class="note">경력 정보는 가상으로 생성되었으며 실제 이력은 [사람 확인 필요]입니다.</p>
+      </section>
+
+      <section id="research" class="section research-section" aria-labelledby="research-title">
+        <p class="section-label">05 / Research</p>
+        <h2 id="research-title">Questions worth<br>tracing.</h2>
+        <div class="research-grid">
+          <article><span class="research-index">A</span><h3>How does latency travel?</h3><p>가상 연구 주제 · tracing scheduler decisions across a workload.</p></article>
+          <article><span class="research-index">B</span><h3>Where does memory wait?</h3><p>가상 연구 주제 · making invisible contention measurable.</p></article>
+        </div>
+      </section>
+
       <section id="games" class="section game-preview" aria-labelledby="games-title">
-        <p class="section-label">04 / Games</p>
+        <p class="section-label">06 / Games</p>
         <h2 id="games-title">A small break<br>from the scheduler.</h2>
-        <p>지렁이 게임 영역입니다. 게임 로직은 다음 개발 루프에서 추가합니다.</p>
-        <div class="game-placeholder" aria-label="지렁이 게임 준비 영역">GAME MODULE / READY</div>
+        <p>짧은 세션으로 즐기는 지렁이 게임입니다. 키보드, 버튼, 스와이프로 조작할 수 있습니다.</p>
+        <div class="game-shell">
+          <div class="game-toolbar" aria-live="polite">
+            <span>Score <strong id="score">0</strong></span>
+            <span>Best <strong id="high-score">0</strong></span>
+            <span id="game-status">Ready</span>
+          </div>
+          <canvas id="snake-canvas" width="400" height="400" aria-label="지렁이 게임 보드"></canvas>
+          <div class="game-actions">
+            <button id="start-game" type="button">Start</button>
+            <button id="pause-game" type="button" disabled>Pause</button>
+            <button id="restart-game" type="button">Restart</button>
+          </div>
+          <div class="direction-pad" aria-label="게임 방향 버튼">
+            <button type="button" data-direction="up" aria-label="위로 이동">↑</button>
+            <button type="button" data-direction="left" aria-label="왼쪽으로 이동">←</button>
+            <button type="button" data-direction="down" aria-label="아래로 이동">↓</button>
+            <button type="button" data-direction="right" aria-label="오른쪽으로 이동">→</button>
+          </div>
+          <p class="game-help">Arrow keys / WASD / swipe</p>
+        </div>
       </section>
 
       <section id="contact" class="section contact-section" aria-labelledby="contact-title">
-        <p class="section-label">05 / Contact</p>
+        <p class="section-label">07 / Contact</p>
         <h2 id="contact-title">Build something<br>fundamental.</h2>
         <p>연락처와 소셜 링크는 [사람 확인 필요]입니다.</p>
       </section>
